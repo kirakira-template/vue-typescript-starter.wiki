@@ -1,4 +1,4 @@
-这是一个配置了typescript,vue-router,vue,以及sass的模板。
+﻿这是一个配置了typescript,vue-router,vue,以及sass的模板。
 
 你可以直接克隆这个项目到你的目录下面。
 
@@ -25,5 +25,7 @@ npm run dev
 ```
 
 成功的话就可以看到初始页面了。
+
+![preview](media/preview.png)
 
 PS：如果想在vsCode的.vue 文件里面看到提示的话，要下这个[插件](https://marketplace.visualstudio.com/items?itemName=prograhammer.tslint-vue)。有点蠢这个插件...
