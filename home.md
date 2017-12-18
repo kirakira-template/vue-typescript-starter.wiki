@@ -11,7 +11,7 @@ git clone git@github.com:Nbsaw/vue-typescript-starter.git 你的项目名
 ``` shell
 rm -rf .git
 git init
-git remote add $giturl
+git remote add $giturl #添加你的仓库地址
 ```
 
 然后改一下`README.md`和`package.json`里面的项目名就好了
