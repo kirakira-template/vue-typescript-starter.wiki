@@ -6,7 +6,7 @@
 git clone git@github.com:Nbsaw/vue-typescript-starter.git 你的项目名
 ```
 
-清空项目信息。因为初始化的话里面有我的commit。(@fimars 赞美大佬)
+清空项目信息。因为初始化的话里面有我的commit。(@[fimars](https://github.com/fimars)赞美大佬)
 
 ``` shell
 rm -rf .git
