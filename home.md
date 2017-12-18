@@ -17,3 +17,5 @@ npm run dev
 ```
 
 成功的话就可以看到初始页面了。
+
+PS：如果想在vsCode的.vue 文件里面看到提示的话，要下这个[插件](https://marketplace.visualstudio.com/items?itemName=prograhammer.tslint-vue)。有点蠢这个插件...
