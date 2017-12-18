@@ -6,7 +6,7 @@
 git clone git@github.com:Nbsaw/vue-typescript-starter.git 你的项目名
 ```
 
-清空项目信息。因为初始化的话里面有我的commit。(@[fimars](https://github.com/fimars)赞美大佬)
+清空项目信息。因为直接克隆不清空的话里面有我的commit。(感谢@[fimars](https://github.com/fimars)大佬提醒)
 
 ``` shell
 rm -rf .git
@@ -14,7 +14,7 @@ git init
 git remote add $giturl
 ```
 
-然后改一下README.md和package.json里面的项目名就好了
+然后改一下`README.md`和`package.json`里面的项目名就好了
 
 之后选择一个你喜欢的包管理器安装就好了。
 
