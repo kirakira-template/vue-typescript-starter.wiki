@@ -21,8 +21,9 @@ After install, you can run this project.
 
 ``` shell
 npm run dev
-If successful,you can see something like this
 ```
+
+If successful,you can see something like this
 
 ![preview](images/preview.png)
 
