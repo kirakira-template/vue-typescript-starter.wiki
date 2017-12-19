@@ -14,9 +14,9 @@ git init
 git remote add origin $giturl #Your project
 ```
 
-Modify README.md and package.json informations.
+Modify `README.md` and `package.json` informations.
 
-Choose a package manager you like and run install.
+Choose a package manager you like and run `install`.
 
 After install, you can run this project.
 
