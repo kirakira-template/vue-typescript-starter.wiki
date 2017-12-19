@@ -1,31 +1,31 @@
-This is a template project configured with typescript, vue-router, vue, and sass.
+﻿这是一个配置了typescript,vue-router,vue,以及sass的模板。
 
-You can clone this project directly to your directory.
+你可以直接克隆这个项目到你的目录下面。
 
 ``` shell
-git clone git@github.com:Nbsaw/vue-typescript-starter.git you-project-name
+git clone git@github.com:Nbsaw/vue-typescript-starter.git 你的项目名
 ```
 
-Clear project information .
+清空项目信息。因为直接克隆不清空的话里面有我的commit。(感谢@[fimars](https://github.com/fimars)大佬提醒)
 
 ``` shell
 rm -rf .git
 git init
-git remote add origin $giturl #Your project
+git remote add origin $giturl #添加你的仓库地址
 ```
 
-Modify `README.md` and `package.json` informations.
+然后改一下`README.md`和`package.json`里面的项目名就好了
 
-Choose a package manager you like and run `install`.
+之后选择一个你喜欢的包管理器安装就好了。
 
-After install, you can run this project.
+安装完后。运行。
 
 ``` shell
 npm run dev
 ```
 
-If successful,you can see something like this
+成功的话就可以看到初始页面了。
 
 ![preview](images/preview.png)
 
-PS：If you are using VsCode, you can install this [plugin](https://marketplace.visualstudio.com/items?itemName=prograhammer.tslint-vue).
+PS：如果想在vsCode的.vue 文件里面看到提示的话，要下这个[插件](https://marketplace.visualstudio.com/items?itemName=prograhammer.tslint-vue)。有点蠢这个插件...
