@@ -12,8 +12,9 @@ Clear project information .
 rm -rf .git
 git init
 git remote add origin $giturl #Your project
-Modify README.md and package.json informations.
 ```
+
+Modify README.md and package.json informations.
 
 Choose a package manager you like and run install.
 
@@ -27,4 +28,4 @@ If successful,you can see something like this
 
 ![preview](images/preview.png)
 
-PS：If you are using VsCode, you can install this plugin.
+PS：If you are using VsCode, you can install this [plugin](https://marketplace.visualstudio.com/items?itemName=prograhammer.tslint-vue).
